@@ -6,9 +6,9 @@
 
 <img src="man/figures/LOLA-logo.png" alt="LOLA logo" width="200"/>
 
-* [Documentation](http://code.databio.org/LOLA).
+* [Documentation](https://docs.bedbase.org/lola/).
 * [Release version at Bioconductor](http://bioconductor.org/packages/LOLA/).
-* [GitHub repository](http://github.com/nsheff/LOLA).
+* [GitHub repository](https://github.com/databio/LOLA).
 
 LOLA is an R package providing functions for testing overlap of sets of genomic regions with public and custom databases. You can think of it as testing your `bed file` (genome regions of interest) against a database of other `bed files` (regions from various previous studies) to look for enrichment of overlaps. This enables you to draw connections between newly generated data, and the growing public databases, leading to new hypotheses and annotation sharing.
 
@@ -31,7 +31,7 @@ if (!requireNamespace("BiocManager", quietly=TRUE))
     install.packages("BiocManager")
 BiocManager::install("GenomicRanges")
 
-devtools::install_github("nsheff/LOLA")
+devtools::install_github("databio/LOLA")
 
 ```
 

@@ -1,6 +1,6 @@
 # LOLA
 
-<img src="img/LOLA-logo.png" alt="LOLA logo" width="300"/>
+<img src="img/LOLA-logo.png" alt="LOLA logo" width="300" class="img-white-bg"/>
 
 LOLA is an R package that tests genomic region sets for enrichment against a database of other region sets. You can think of it as testing your BED file (your regions of interest) against many other BED files from previous studies, to see which ones overlap it more than you would expect by chance. This lets you draw connections between new data and the growing public databases. The name stands for *Locus Overlap Analysis*.
 

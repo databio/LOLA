@@ -3,6 +3,5 @@
 .gitignore
 R/*.old
 .travis.yml
-_pkgdown.yaml
 ^docs$
 ^\.github$

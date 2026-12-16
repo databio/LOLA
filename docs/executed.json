@@ -1,0 +1,153 @@
+{
+ "image": "bioconductor/bioconductor_docker:RELEASE_3_22",
+ "outputs": {
+  "articles/choosingUniverse.md": {
+   "source": "vignettes/choosingUniverse.Rmd",
+   "blob": "524e7bb9b76eb00252751e6badcac753b3593dd5"
+  },
+  "articles/gettingStarted.md": {
+   "source": "vignettes/gettingStarted.Rmd",
+   "blob": "a6a96b1639c7140b36c3720e867689e28eaaa6a1"
+  },
+  "articles/usingLOLACore.md": {
+   "source": "vignettes/usingLOLACore.Rmd",
+   "blob": "b4c2f6185bc955543d2378ac564f56b3527a318b"
+  },
+  "reference/LOLA.md": {
+   "source": "man/LOLA.Rd",
+   "blob": "49d81832d4013bd51085507af7f0cf775ead22ff"
+  },
+  "reference/buildRestrictedUniverse.md": {
+   "source": "man/buildRestrictedUniverse.Rd",
+   "blob": "dc30a1c51659f275e1c60496670d0f5cbbc4ee71"
+  },
+  "reference/checkUniverseAppropriateness.md": {
+   "source": "man/checkUniverseAppropriateness.Rd",
+   "blob": "1152dcc2a95476285a0353dfa0bda155855bc84a"
+  },
+  "reference/cleanws.md": {
+   "source": "man/cleanws.Rd",
+   "blob": "97540e9ad60ea350b252ff9367ddddf70867e672"
+  },
+  "reference/countOverlapsAnyRev.md": {
+   "source": "man/countOverlapsAnyRev.Rd",
+   "blob": "2ac13ff484b6ebaba1fbac18ab59b5d5909c255f"
+  },
+  "reference/extractEnrichmentOverlaps.md": {
+   "source": "man/extractEnrichmentOverlaps.Rd",
+   "blob": "40b869854d51781cca6de07ab56e10b9da96a087"
+  },
+  "reference/getRegionFile.md": {
+   "source": "man/getRegionFile.Rd",
+   "blob": "59f553ef81daa2cb4dd542c2f0b1a5f160c6e9cf"
+  },
+  "reference/getRegionSet.md": {
+   "source": "man/getRegionSet.Rd",
+   "blob": "11551c7c3031fd010fc568bb8c87b1c4ab90ec07"
+  },
+  "reference/lapplyAlias.md": {
+   "source": "man/lapplyAlias.Rd",
+   "blob": "8f65cbeaa3cf6877906db6b103aaf356b7c358fa"
+  },
+  "reference/listRegionSets.md": {
+   "source": "man/listRegionSets.Rd",
+   "blob": "02ec00678bfb382c7682b1f3e4de5717b96f2e7e"
+  },
+  "reference/listToGRangesList.md": {
+   "source": "man/listToGRangesList.Rd",
+   "blob": "b54c1b0dde5e7303889a4f5b17839f863ab7739c"
+  },
+  "reference/loadRegionDB.md": {
+   "source": "man/loadRegionDB.Rd",
+   "blob": "4ef54fabba6dbeb3f3e4ff8a9274c26b52996fe7"
+  },
+  "reference/mergeRegionDBs.md": {
+   "source": "man/mergeRegionDBs.Rd",
+   "blob": "4211bd19866c866386c6ad844ce34c84bc0a937b"
+  },
+  "reference/nlist.md": {
+   "source": "man/nlist.Rd",
+   "blob": "58e494dee05be6da6780b9101b32b96b1e87bb14"
+  },
+  "reference/plotTopLOLAEnrichments.md": {
+   "source": "man/plotTopLOLAEnrichments.Rd",
+   "blob": "b138291f3020b90dbd5f0a58b90287572891ab4a"
+  },
+  "reference/readBed.md": {
+   "source": "man/readBed.Rd",
+   "blob": "0a40bffbeff8413d68971ffae6521fa9c88f6ad2"
+  },
+  "reference/readCollection.md": {
+   "source": "man/readCollection.Rd",
+   "blob": "92a96718be91fb0dcdde01a9d71c0b4927b98a46"
+  },
+  "reference/readCollectionAnnotation.md": {
+   "source": "man/readCollectionAnnotation.Rd",
+   "blob": "b5ee6aaaf596ffa566f12d510cdcfa119b836f3a"
+  },
+  "reference/readCollectionFiles.md": {
+   "source": "man/readCollectionFiles.Rd",
+   "blob": "0f72db63b50132418e715faf14a494d58b02d7ed"
+  },
+  "reference/readRegionGRL.md": {
+   "source": "man/readRegionGRL.Rd",
+   "blob": "81ad36e413b6c81b990198eb1fc1c5b783ef07d2"
+  },
+  "reference/readRegionSetAnnotation.md": {
+   "source": "man/readRegionSetAnnotation.Rd",
+   "blob": "e39459215113a11a0ed5438ee3b892956e1d1561"
+  },
+  "reference/redefineUserSets.md": {
+   "source": "man/redefineUserSets.Rd",
+   "blob": "b9bce7923e80a3c2fd7441c96d8f0c9d8ada3776"
+  },
+  "reference/replaceFileExtension.md": {
+   "source": "man/replaceFileExtension.Rd",
+   "blob": "7099752eb027ac99de325fe5bebbb0572b69d921"
+  },
+  "reference/runLOLA.md": {
+   "source": "man/runLOLA.Rd",
+   "blob": "9c4c33b025779690d6115c6b11e5f8b9931eef18"
+  },
+  "reference/sampleGRL.md": {
+   "source": "man/sampleGRL.Rd",
+   "blob": "a3205484ee1bc1fa882ad6cca40087820367ce3a"
+  },
+  "reference/setLapplyAlias.md": {
+   "source": "man/setLapplyAlias.Rd",
+   "blob": "8f7e9dabffc743f065741f971876c4edd000a114"
+  },
+  "reference/setSharedDataDir.md": {
+   "source": "man/setSharedDataDir.Rd",
+   "blob": "0db0ecbbe3f292d757c2868a65500078affb0434"
+  },
+  "reference/splitDataTable.md": {
+   "source": "man/splitDataTable.Rd",
+   "blob": "bdfeff95a4ad20fdcd87eb68a2cfdbfb1ff14664"
+  },
+  "reference/splitFileIntoCollection.md": {
+   "source": "man/splitFileIntoCollection.Rd",
+   "blob": "f02c12e4cbc0ae3a0a2f50825141212ee152d486"
+  },
+  "reference/userSets.md": {
+   "source": "man/userSets.Rd",
+   "blob": "108a65d8aebffcbe376a83376710d76552e6ad57"
+  },
+  "reference/userUniverse.md": {
+   "source": "man/userUniverse.Rd",
+   "blob": "51c54ddfef0b9dd489a475c431d51beb7916f93e"
+  },
+  "reference/write.tsv.md": {
+   "source": "man/write.tsv.Rd",
+   "blob": "6e25cec4499014bd9fc72393c779c1d54a1ca13a"
+  },
+  "reference/writeCombinedEnrichment.md": {
+   "source": "man/writeCombinedEnrichment.Rd",
+   "blob": "ac66acf9635d11843de0a8b9c7d503ac6dac8257"
+  },
+  "reference/writeDataTableSplitByColumn.md": {
+   "source": "man/writeDataTableSplitByColumn.Rd",
+   "blob": "dca15032bb62639c44ed0261635812fd1dc3d70a"
+  }
+ }
+}

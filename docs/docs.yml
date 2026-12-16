@@ -1,0 +1,45 @@
+# Sidebar and settings for LOLA's pages at https://docs.bedbase.org/lola/
+# (built by databio/doc-hubs, hubs/bedbase).
+#
+# articles/ and reference/ are generated. Edit vignettes/*.Rmd or the roxygen
+# comments in R/, then run doc-hubs' scripts/execute_r_docs.py on this repo and
+# commit the result.
+site_name: LOLA
+r_docs:
+  # GenomeInfoDb: the sample data needs it. simpleCache: without it,
+  # loadRegionDB() prints a warning.
+  packages: [GenomeInfoDb, simpleCache]
+nav:
+  - LOLA: README.md
+  - Getting started: articles/gettingStarted.md
+  - Using LOLA Core: articles/usingLOLACore.md
+  - Choosing a universe: articles/choosingUniverse.md
+  - Reference:
+      - Enrichment:
+          - runLOLA: reference/runLOLA.md
+          - checkUniverseAppropriateness: reference/checkUniverseAppropriateness.md
+          - buildRestrictedUniverse: reference/buildRestrictedUniverse.md
+          - redefineUserSets: reference/redefineUserSets.md
+      - Results:
+          - extractEnrichmentOverlaps: reference/extractEnrichmentOverlaps.md
+          - plotTopLOLAEnrichments: reference/plotTopLOLAEnrichments.md
+          - writeCombinedEnrichment: reference/writeCombinedEnrichment.md
+      - Region databases:
+          - loadRegionDB: reference/loadRegionDB.md
+          - mergeRegionDBs: reference/mergeRegionDBs.md
+          - listRegionSets: reference/listRegionSets.md
+          - getRegionSet: reference/getRegionSet.md
+          - getRegionFile: reference/getRegionFile.md
+          - readCollection: reference/readCollection.md
+          - readCollectionAnnotation: reference/readCollectionAnnotation.md
+          - readCollectionFiles: reference/readCollectionFiles.md
+          - readRegionGRL: reference/readRegionGRL.md
+          - readRegionSetAnnotation: reference/readRegionSetAnnotation.md
+          - readBed: reference/readBed.md
+          - splitFileIntoCollection: reference/splitFileIntoCollection.md
+          - setSharedDataDir: reference/setSharedDataDir.md
+      - Sample data:
+          - userSets: reference/userSets.md
+          - userUniverse: reference/userUniverse.md
+collapsed: [Reference]
+unlisted: Internal functions

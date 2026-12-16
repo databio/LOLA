@@ -128,4 +128,4 @@ Or, if you haven't already loaded the database, you can just give the path to th
 getRegionSet(dbPath, collections="ucsc_example", filenames="vistaEnhancers.bed")
 ```
 
-Now that you have a basic idea of what the functions are, you can follow some other vignettes, such as [Using LOLA Core](http://code.databio.org/LOLA/articles/usingLOLACore.html), to see how this works on a realistic dataset.
+Now that you have a basic idea of what the functions are, you can follow some other vignettes, such as [Using LOLA Core](usingLOLACore.html), to see how this works on a realistic dataset.
